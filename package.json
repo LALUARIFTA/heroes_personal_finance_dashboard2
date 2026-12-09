@@ -1,0 +1,22 @@
+{
+  "name": "heroes-personal-finance-dashboard",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A static personal finance dashboard template with interactive demo data.",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs && tailwindcss -i ./src/styles/dashboard.css -o ./dist/styles/dashboard.css --minify",
+    "check": "node scripts/check.mjs",
+    "preview": "serve dist --listen 4173"
+  },
+  "dependencies": {
+    "chart.js": "4.4.3",
+    "lucide": "0.395.0"
+  },
+  "devDependencies": {
+    "serve": "14.2.6",
+    "tailwindcss": "3.4.19"
+  }
+}

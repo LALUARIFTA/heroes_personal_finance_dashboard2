@@ -1,5 +1,7 @@
 # Heroes — Personal Finance Dashboard
 
+Dibuat oleh [Lalu Arif Trasna Ashari](https://github.com/LALUARIFTA)
+
 Template dashboard keuangan pribadi yang responsif dan dapat dijalankan tanpa login, backend, atau API key.
 
 **[Buka demo di GitHub Pages](https://laluarifta.github.io/heroes_personal_finance_dashboard2/)**
